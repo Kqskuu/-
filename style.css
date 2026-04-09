@@ -1,0 +1,143 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* --- EKRANY --- */
+.screen {
+  width: 100%;
+  height: 100vh;
+  display: none;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+  padding: 20px;
+}
+.photo {
+  filter: drop-shadow(0 0 15px black);
+   width: 150%;
+
+}
+
+.active {
+  display: flex;
+}
+
+/* --- SCREEN 1 --- */
+#screen1 {
+  background: rgba(241, 227, 227, 0.719);
+}
+
+.envelope {
+  width: 140px;
+  height: 90px;
+  background: rgb(220, 169, 176);
+  position: relative;
+  border-radius: 10px;
+  cursor: pointer;
+  overflow: hidden;
+}
+
+/* klapka */
+.flap {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: #e3bec6;
+  clip-path: polygon(0 0, 100% 0, 50% 50%);
+  transition: 0.6s;
+}
+
+.envelope.open .flap {
+  transform: rotateX(180deg);
+}
+
+.heart {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 24px;
+}
+
+.small-text {
+  margin-top: 20px;
+  font-size: 18px;
+}
+
+/* --- SCREEN 2 --- */
+#screen2 {
+  background: #fba3ec47;
+  color: white;
+}
+
+.mail-box {
+  background: rgba(174, 111, 163, 0.777);
+  padding: 20px;
+  border-radius: 10px;
+  width: 90%;
+  max-width: 350px;
+}
+
+.link {
+  margin-top: 20px;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+/* --- SCREEN 3 --- */
+#screen3 {
+  background: #fba3ec50;
+  color: rgb(0, 0, 0);
+  overflow-y: auto;
+}
+
+/* girlanda */
+.banner {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.triangle {
+  width: 0;
+  height: 0;
+  border-left: 12px solid transparent;
+  border-right: 12px solid transparent;
+  border-top: 20px solid rgb(0, 0, 0);
+}
+
+/* zdjęcie */
+.photo {
+  width: 60%;
+  max-width: 220px;
+  position: relative;
+  left: -300px;
+  animation: slideIn 2s forwards;
+}
+
+@keyframes slideIn {
+  to {
+    left: 0;
+  }
+}
+
+.message {
+  margin-top: 20px;
+  max-width: 500px;
+}
+
+/* 📱 RESPONSYWNOŚĆ */
+@media (max-width: 600px) {
+  h2 {
+    font-size: 20px;
+  }
+
+}

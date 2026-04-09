@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>:></title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<audio id="music" src="music.mp3" loop></audio>
+
+<!-- SCREEN 1 -->
+<div id="screen1" class="screen active">
+  <h2>Hi!!!</h2>
+
+  <div class="envelope" onclick="openEnvelope()">
+    <div class="flap"></div>
+    <div class="heart">❤️</div>
+  </div>
+
+  <div class="small-text">Masz nowego emaila<br>Kliknij w kopertę by go otworzyć</div>
+</div>
+
+<!-- SCREEN 2 -->
+<div id="screen2" class="screen">
+  <div class="mail-box">
+    <p>Od: Katarzyna Nowak</p>
+    <p>Do: Julia Ragan</p>
+    <p>Message:</p>
+    <p><b>Sprawdź tą wspaniałą wiadomość!</b></p>
+
+    <div class="link" onclick="goToScreen3()">zobacz załącznik</div>
+  </div>
+</div>
+
+<!-- SCREEN 3 -->
+<div id="screen3" class="screen">
+<br>
+<br>
+<br>
+<br>
+  <img src="jk-removebg-preview.png" class="photo">
+
+  <div class="message">
+    <h2>WSZYSTKIEGO NAJLEPSZEGO💗🌷</h2>
+    <p>
+Kończysz dziś 16 lat i nawet nie wiem od czego zacząć bo 
+żadne słowa nie są w stanie oddać tego, jak bardzo jesteś 
+dla mnie ważna.<br>
+ Pamiętam tyle naszych wspólnych chwil -tych 
+śmiesznych, kiedy nie mogłyśmy przestać się śmiać, tych trudnych, 
+kiedy wystarczyło, że byłaś obok, i od razu było trochę 
+łatwiej.<br> 
+Jesteś osobą, przy której mogę być w 100% sobą, bez 
+udawania, bez strachu, bez wstydu. I to jest coś najcenniejszego, co 
+mogłam dostać.<br> 
+Dziękuję Ci za każdą rozmowę do późna, za 
+każde „będzie dobrze”, nawet kiedy obie nie byłyśmy tego 
+pewne.<br> 
+Dziękuję za Twoją cierpliwość, za Twoje wsparcie i 
+za to, że po prostu jesteś.<br> 
+Bo Twoja obecność zmienia wszystko.<br>
+Masz w sobie tyle dobra, tyle ciepła i siły, że czasem aż 
+trudno uwierzyć, że jedna osoba może być tak wyjątkowa.<br>
+Jesteś moim Słońcem w pochmurne dni.<br>
+I wiem, że jeszcze tyle pięknych rzeczy przed Tobą - marzenia, które się 
+spełnią, miejsca, które zobaczysz, ludzie, których spotkasz, 
+ale mam nadzieję, że w tym wszystkim zawsze będę przy Tobie.<br>
+Życzę Ci, żebyś nigdy nie przestała wierzyć w siebie. Żebyś 
+zawsze pamiętała, ile jesteś warta. I żebyś była szczęśliwa - 
+tak naprawdę, tak po swojemu.<br>
+Kocham Cię najbardziej na świecie i jestem niesamowicie wdzięczna, 
+że jesteś moją najlepszą przyjaciółką.<br><br>
+
+Wszystkiego najlepszego ❤️‍🩹
+  </p>
+  </div>
+
+</div>
+
+<script src="birthday.js"></script>
+</body>
+</html>
